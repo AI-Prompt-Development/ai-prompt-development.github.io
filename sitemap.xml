@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://ai-prompt-development.github.io/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ai-prompt-development.github.io/prompt-engineering-guide/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ai-prompt-development.github.io/llm-token-optimization/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ai-prompt-development.github.io/chain-of-thought-prompts/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ai-prompt-development.github.io/ai-code-review-prompts/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ai-prompt-development.github.io/multilingual-prompt-library/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ai-prompt-development.github.io/prompt-injection-defense/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ai-prompt-development.github.io/rag-prompt-templates/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ai-prompt-development.github.io/ai-system-prompt-collection/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ai-prompt-development.github.io/prompt-evaluation-framework/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ai-prompt-development.github.io/zero-shot-few-shot-examples/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://github.com/AI-Prompt-Development/prompt-engineering-guide</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://github.com/AI-Prompt-Development/llm-token-optimization</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://github.com/AI-Prompt-Development/chain-of-thought-prompts</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://github.com/AI-Prompt-Development/ai-code-review-prompts</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://github.com/AI-Prompt-Development/multilingual-prompt-library</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://github.com/AI-Prompt-Development/prompt-injection-defense</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://github.com/AI-Prompt-Development/rag-prompt-templates</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://github.com/AI-Prompt-Development/ai-system-prompt-collection</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://github.com/AI-Prompt-Development/prompt-evaluation-framework</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://github.com/AI-Prompt-Development/zero-shot-few-shot-examples</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+</urlset>
