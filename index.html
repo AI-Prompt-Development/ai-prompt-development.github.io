@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- PRIMARY SEO -->
+<title>AI Prompt Development — Open-Source Prompt Engineering Guides, LLM Optimization & AI Tools</title>
+<meta name="description" content="Free open-source prompt engineering guides, LLM token optimization, chain-of-thought prompts, RAG templates, security patterns and multilingual AI prompt libraries for GPT-4, Claude, Gemini and open-source models.">
+<meta name="keywords" content="prompt engineering, LLM prompting, AI prompts, ChatGPT prompts, GPT-4 guide, Claude prompting, token optimization, chain of thought, RAG prompts, AI security, prompt injection, system prompts, few-shot learning, zero-shot prompting, multilingual prompts, prompt template, AI tools, NLP, machine learning, artificial intelligence, prompt mühendisliği, yapay zeka prompt, Prompt-Engineering Leitfaden, ingénierie de prompts, ingeniería de prompts, 提示工程, промпт инжиниринг, プロンプトエンジニアリング, 프롬프트 엔지니어링">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="AI Prompt Development">
+<link rel="canonical" href="https://ai-prompt-development.github.io">
+
+<!-- MULTI-LANGUAGE KEYWORDS -->
+<!-- TR: prompt mühendisliği, yapay zeka prompt, LLM optimizasyonu, dil modeli rehberi, token tasarrufu, düşünce zinciri, RAG şablonları, prompt güvenliği, çok dilli promptlar -->
+<!-- DE: Prompt-Engineering, KI-Eingabeoptimierung, Sprachmodell-Leitfaden, Token-Optimierung, Gedankenkette, Sicherheits-Prompts, mehrsprachige Prompts -->
+<!-- FR: ingénierie de prompts, optimisation LLM, guide de modèles de langage, optimisation des tokens, chaîne de pensée, modèles RAG, prompts multilingues -->
+<!-- ES: ingeniería de prompts, optimización LLM, guía de modelos de lenguaje, optimización de tokens, cadena de pensamiento, plantillas RAG, prompts multilingues -->
+<!-- AR: هندسة المطالبات, تحسين نماذج اللغة, دليل الذكاء الاصطناعي, تحسين الرموز, سلسلة الأفكار, قوالب RAG -->
+<!-- ZH: 提示工程, 大型语言模型优化, AI提示指南, Token优化, 思维链, RAG模板, 多语言提示 -->
+<!-- RU: инжиниринг промптов, оптимизация LLM, руководство по языковым моделям, оптимизация токенов, цепочка мыслей, шаблоны RAG -->
+<!-- JA: プロンプトエンジニアリング, 大規模言語モデル最適化, AIプロンプトガイド, トークン最適化, 思考の連鎖, RAGテンプレート -->
+<!-- KO: 프롬프트 엔지니어링, 대형 언어 모델 최적화, AI 프롬프트 가이드, 토큰 최적화, 사고의 연쇄, RAG 템플릿 -->
+<!-- PT: engenharia de prompts, otimização LLM, guia de modelos de linguagem, otimização de tokens, cadeia de pensamento, modelos RAG -->
+
+<!-- OPEN GRAPH -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ai-prompt-development.github.io">
+<meta property="og:title" content="AI Prompt Development — Open-Source Prompt Engineering">
+<meta property="og:description" content="Free open-source prompt engineering guides and LLM optimization resources for GPT-4, Claude, Gemini and open-source models. 10+ repositories, 15 languages.">
+<meta property="og:image" content="https://raw.githubusercontent.com/AI-Prompt-Development/AI-Prompt-Development/main/assets/banner.jpg">
+<meta property="og:site_name" content="AI Prompt Development">
+<meta property="og:locale" content="en_US">
+
+<!-- TWITTER CARD -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@PromptDevAI">
+<meta name="twitter:creator" content="@PromptDevAI">
+<meta name="twitter:title" content="AI Prompt Development — Open-Source Prompt Engineering">
+<meta name="twitter:description" content="Free prompt engineering guides, token optimization, CoT prompts, RAG templates, security patterns. 15 languages.">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/AI-Prompt-Development/AI-Prompt-Development/main/assets/banner.jpg">
+
+<!-- JSON-LD STRUCTURED DATA -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "AI Prompt Development",
+  "url": "https://ai-prompt-development.github.io",
+  "description": "Open-source prompt engineering guides and LLM optimization resources",
+  "author": {
+    "@type": "Organization",
+    "name": "AI Prompt Development",
+    "url": "https://github.com/AI-Prompt-Development",
+    "sameAs": [
+      "https://x.com/PromptDevAI",
+      "https://www.linkedin.com/in/ai-prompt-development/",
+      "https://github.com/AI-Prompt-Development"
+    ]
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://github.com/search?q=org%3AAI-Prompt-Development+{search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "AI Prompt Development Repositories",
+  "itemListElement": [
+    {"@type":"ListItem","position":1,"name":"Prompt Engineering Guide","url":"https://github.com/AI-Prompt-Development/prompt-engineering-guide"},
+    {"@type":"ListItem","position":2,"name":"LLM Token Optimization","url":"https://github.com/AI-Prompt-Development/llm-token-optimization"},
+    {"@type":"ListItem","position":3,"name":"Chain-of-Thought Prompts","url":"https://github.com/AI-Prompt-Development/chain-of-thought-prompts"},
+    {"@type":"ListItem","position":4,"name":"AI Code Review Prompts","url":"https://github.com/AI-Prompt-Development/ai-code-review-prompts"},
+    {"@type":"ListItem","position":5,"name":"Multilingual Prompt Library","url":"https://github.com/AI-Prompt-Development/multilingual-prompt-library"},
+    {"@type":"ListItem","position":6,"name":"Prompt Injection Defense","url":"https://github.com/AI-Prompt-Development/prompt-injection-defense"},
+    {"@type":"ListItem","position":7,"name":"RAG Prompt Templates","url":"https://github.com/AI-Prompt-Development/rag-prompt-templates"},
+    {"@type":"ListItem","position":8,"name":"AI System Prompt Collection","url":"https://github.com/AI-Prompt-Development/ai-system-prompt-collection"},
+    {"@type":"ListItem","position":9,"name":"Prompt Evaluation Framework","url":"https://github.com/AI-Prompt-Development/prompt-evaluation-framework"},
+    {"@type":"ListItem","position":10,"name":"Zero-Shot & Few-Shot Examples","url":"https://github.com/AI-Prompt-Development/zero-shot-few-shot-examples"}
+  ]
+}
+</script>
+
+<!-- HREFLANG -->
+<link rel="alternate" hreflang="en" href="https://ai-prompt-development.github.io">
+<link rel="alternate" hreflang="tr" href="https://ai-prompt-development.github.io">
+<link rel="alternate" hreflang="de" href="https://ai-prompt-development.github.io">
+<link rel="alternate" hreflang="fr" href="https://ai-prompt-development.github.io">
+<link rel="alternate" hreflang="es" href="https://ai-prompt-development.github.io">
+<link rel="alternate" hreflang="ar" href="https://ai-prompt-development.github.io">
+<link rel="alternate" hreflang="zh" href="https://ai-prompt-development.github.io">
+<link rel="alternate" hreflang="ru" href="https://ai-prompt-development.github.io">
+<link rel="alternate" hreflang="ja" href="https://ai-prompt-development.github.io">
+<link rel="alternate" hreflang="ko" href="https://ai-prompt-development.github.io">
+<link rel="alternate" hreflang="x-default" href="https://ai-prompt-development.github.io">
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#0d1117;--panel:#161b22;--border:#21262d;
+  --text:#e6edf3;--muted:#8b949e;--accent:#58a6ff;
+  --green:#3fb950;--purple:#a371f7;
+}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif;
+  background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden}
+
+/* NAV */
+nav{position:sticky;top:0;z-index:100;background:rgba(13,17,23,.95);
+  backdrop-filter:blur(12px);border-bottom:1px solid var(--border);
+  padding:0 24px;height:52px;display:flex;align-items:center;justify-content:space-between}
+.nav-brand{font-weight:700;font-size:.95rem;color:var(--text);text-decoration:none;display:flex;align-items:center;gap:10px}
+.nav-logo{width:28px;height:28px;border-radius:6px}
+.nav-links{display:flex;gap:20px;align-items:center}
+.nav-links a{color:var(--muted);text-decoration:none;font-size:.85rem;transition:color .15s}
+.nav-links a:hover{color:var(--text)}
+.nav-btn{background:var(--accent);color:#0d1117;padding:6px 14px;border-radius:6px;font-weight:600;font-size:.82rem;text-decoration:none}
+.nav-btn:hover{opacity:.85;color:#0d1117}
+
+/* HERO */
+.hero{text-align:center;padding:72px 24px 56px;max-width:860px;margin:0 auto}
+.hero-logo{width:96px;height:96px;border-radius:20px;margin-bottom:24px;box-shadow:0 0 40px rgba(88,166,255,.3)}
+.hero h1{font-size:clamp(1.8rem,5vw,3rem);font-weight:800;line-height:1.15;margin-bottom:16px;letter-spacing:-.02em}
+.hero h1 span{color:var(--accent)}
+.hero-desc{color:var(--muted);font-size:1.05rem;max-width:640px;margin:0 auto 32px;line-height:1.75}
+.hero-badges{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:28px}
+.badge{background:rgba(88,166,255,.12);border:1px solid rgba(88,166,255,.25);
+  color:var(--accent);padding:4px 14px;border-radius:999px;font-size:.78rem;font-weight:600}
+.hero-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn-p{background:var(--accent);color:#0d1117;padding:12px 28px;border-radius:8px;
+  text-decoration:none;font-weight:700;font-size:.95rem;transition:opacity .15s}
+.btn-p:hover{opacity:.85}
+.btn-s{background:transparent;border:1px solid var(--border);color:var(--text);
+  padding:12px 24px;border-radius:8px;text-decoration:none;font-size:.9rem}
+.btn-s:hover{border-color:var(--accent);color:var(--accent)}
+
+/* STATS */
+.stats{display:flex;justify-content:center;gap:48px;padding:32px 24px;
+  border-top:1px solid var(--border);border-bottom:1px solid var(--border);
+  background:var(--panel)}
+.stat{text-align:center}
+.stat-n{font-size:1.8rem;font-weight:800;color:var(--accent)}
+.stat-l{color:var(--muted);font-size:.82rem;margin-top:2px}
+
+/* REPOS */
+.section{max-width:1100px;margin:0 auto;padding:60px 24px}
+.section-title{font-size:1.5rem;font-weight:700;margin-bottom:8px}
+.section-sub{color:var(--muted);font-size:.9rem;margin-bottom:36px}
+.repo-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
+.repo-card{background:var(--panel);border:1px solid var(--border);border-radius:10px;
+  padding:20px;text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:10px;
+  transition:border-color .2s,transform .2s}
+.repo-card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.repo-name{font-size:1rem;font-weight:700;color:var(--accent)}
+.repo-desc{color:var(--muted);font-size:.85rem;line-height:1.6;flex:1}
+.repo-tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{background:rgba(163,113,247,.1);border:1px solid rgba(163,113,247,.2);
+  color:var(--purple);padding:2px 10px;border-radius:999px;font-size:.7rem;font-weight:500}
+.repo-meta{display:flex;gap:16px;font-size:.78rem;color:var(--muted)}
+
+/* LANGS */
+.langs{max-width:1100px;margin:0 auto;padding:0 24px 60px}
+.lang-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}
+.lang-card{background:var(--panel);border:1px solid var(--border);border-radius:8px;
+  padding:12px 16px;display:flex;align-items:center;gap:10px;font-size:.85rem}
+.lang-flag{font-size:1.3rem}
+
+/* FOOTER */
+footer{background:var(--panel);border-top:1px solid var(--border);
+  text-align:center;padding:32px 24px;color:var(--muted);font-size:.85rem}
+footer a{color:var(--accent);text-decoration:none}
+footer .footer-links{display:flex;gap:20px;justify-content:center;margin-top:12px;flex-wrap:wrap}
+
+@media(max-width:600px){
+  .stats{gap:24px}
+  .hero{padding:48px 16px 40px}
+  nav{padding:0 16px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="nav-brand" href="/">
+    <img class="nav-logo"
+      src="https://raw.githubusercontent.com/AI-Prompt-Development/AI-Prompt-Development/main/assets/logo.png"
+      alt="AI Prompt Development"
+      onerror="this.style.display='none'">
+    AI Prompt Development
+  </a>
+  <div class="nav-links">
+    <a href="#repositories">Repositories</a>
+    <a href="#languages">Languages</a>
+    <a href="https://github.com/AI-Prompt-Development" target="_blank" rel="noopener">GitHub</a>
+    <a class="nav-btn" href="https://github.com/AI-Prompt-Development/prompt-engineering-guide" target="_blank" rel="noopener">Get Started</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <img class="hero-logo"
+    src="https://raw.githubusercontent.com/AI-Prompt-Development/AI-Prompt-Development/main/assets/logo.png"
+    alt="AI Prompt Development Logo"
+    onerror="this.style.display='none'">
+  <h1>Open-Source <span>Prompt Engineering</span><br>for Everyone</h1>
+  <p class="hero-desc">
+    Free guides, templates, and tools for working effectively with GPT-4, Claude, Gemini, and open-source LLMs.
+    Token optimization, Chain-of-Thought, RAG, Security — all in one place, in 15 languages.
+  </p>
+  <div class="hero-badges">
+    <span class="badge">Prompt Engineering</span>
+    <span class="badge">Token Optimization</span>
+    <span class="badge">Chain-of-Thought</span>
+    <span class="badge">RAG Templates</span>
+    <span class="badge">Security</span>
+    <span class="badge">15 Languages</span>
+    <span class="badge">MIT License</span>
+  </div>
+  <div class="hero-btns">
+    <a class="btn-p" href="https://github.com/AI-Prompt-Development/prompt-engineering-guide" target="_blank" rel="noopener">Start with the Guide</a>
+    <a class="btn-s" href="https://github.com/AI-Prompt-Development" target="_blank" rel="noopener">View All Repositories</a>
+  </div>
+</div>
+
+<div class="stats">
+  <div class="stat"><div class="stat-n">10</div><div class="stat-l">Repositories</div></div>
+  <div class="stat"><div class="stat-n">15</div><div class="stat-l">Languages</div></div>
+  <div class="stat"><div class="stat-n">100%</div><div class="stat-l">Free & Open Source</div></div>
+  <div class="stat"><div class="stat-n">MIT</div><div class="stat-l">License</div></div>
+</div>
+
+<div class="section" id="repositories">
+  <div class="section-title">Repositories</div>
+  <div class="section-sub">Everything you need to work effectively with large language models</div>
+  <div class="repo-grid">
+
+    <a class="repo-card" href="https://github.com/AI-Prompt-Development/prompt-engineering-guide" target="_blank" rel="noopener">
+      <div class="repo-name">prompt-engineering-guide</div>
+      <div class="repo-desc">Complete guide — zero-shot, few-shot, CoT, role prompting, structured output, anti-patterns, model comparison.</div>
+      <div class="repo-tags"><span class="tag">guide</span><span class="tag">GPT-4</span><span class="tag">Claude</span></div>
+      <div class="repo-meta"><span>⭐ Starter guide</span><span>🌐 15 languages</span></div>
+    </a>
+
+    <a class="repo-card" href="https://github.com/AI-Prompt-Development/llm-token-optimization" target="_blank" rel="noopener">
+      <div class="repo-name">llm-token-optimization</div>
+      <div class="repo-desc">Reduce API costs 30–70% without sacrificing quality. Cost calculator, benchmarks, 6 optimization strategies.</div>
+      <div class="repo-tags"><span class="tag">cost</span><span class="tag">tokens</span><span class="tag">efficiency</span></div>
+      <div class="repo-meta"><span>💰 Save 30–70%</span><span>📊 Benchmarks</span></div>
+    </a>
+
+    <a class="repo-card" href="https://github.com/AI-Prompt-Development/chain-of-thought-prompts" target="_blank" rel="noopener">
+      <div class="repo-name">chain-of-thought-prompts</div>
+      <div class="repo-desc">CoT, Tree-of-Thought, ReAct, Self-Consistency frameworks. +40–80% accuracy on reasoning tasks.</div>
+      <div class="repo-tags"><span class="tag">CoT</span><span class="tag">reasoning</span><span class="tag">math</span></div>
+      <div class="repo-meta"><span>🧠 +40–80% accuracy</span></div>
+    </a>
+
+    <a class="repo-card" href="https://github.com/AI-Prompt-Development/ai-code-review-prompts" target="_blank" rel="noopener">
+      <div class="repo-name">ai-code-review-prompts</div>
+      <div class="repo-desc">Code review, security audit, debugging, refactoring, test generation, documentation prompts.</div>
+      <div class="repo-tags"><span class="tag">code</span><span class="tag">security</span><span class="tag">review</span></div>
+      <div class="repo-meta"><span>🔍 7 prompt types</span></div>
+    </a>
+
+    <a class="repo-card" href="https://github.com/AI-Prompt-Development/multilingual-prompt-library" target="_blank" rel="noopener">
+      <div class="repo-name">multilingual-prompt-library</div>
+      <div class="repo-desc">Same semantic intent in 15 languages — culturally adapted, not just translated. English to Polish.</div>
+      <div class="repo-tags"><span class="tag">multilingual</span><span class="tag">i18n</span><span class="tag">15 langs</span></div>
+      <div class="repo-meta"><span>🌍 15 languages</span></div>
+    </a>
+
+    <a class="repo-card" href="https://github.com/AI-Prompt-Development/prompt-injection-defense" target="_blank" rel="noopener">
+      <div class="repo-name">prompt-injection-defense</div>
+      <div class="repo-desc">Attack examples, defense patterns, input sanitization, structural separation, security checklist.</div>
+      <div class="repo-tags"><span class="tag">security</span><span class="tag">injection</span><span class="tag">defense</span></div>
+      <div class="repo-meta"><span>🔒 Security focused</span></div>
+    </a>
+
+    <a class="repo-card" href="https://github.com/AI-Prompt-Development/rag-prompt-templates" target="_blank" rel="noopener">
+      <div class="repo-name">rag-prompt-templates</div>
+      <div class="repo-desc">Grounded generation templates — no hallucination patterns, multi-document RAG, confidence scoring.</div>
+      <div class="repo-tags"><span class="tag">RAG</span><span class="tag">retrieval</span><span class="tag">grounded</span></div>
+      <div class="repo-meta"><span>📚 Anti-hallucination</span></div>
+    </a>
+
+    <a class="repo-card" href="https://github.com/AI-Prompt-Development/ai-system-prompt-collection" target="_blank" rel="noopener">
+      <div class="repo-name">ai-system-prompt-collection</div>
+      <div class="repo-desc">Battle-tested system prompts — customer service, software engineer, researcher, writer, analyst, tutor.</div>
+      <div class="repo-tags"><span class="tag">system prompt</span><span class="tag">persona</span></div>
+      <div class="repo-meta"><span>🤖 6 categories</span></div>
+    </a>
+
+    <a class="repo-card" href="https://github.com/AI-Prompt-Development/prompt-evaluation-framework" target="_blank" rel="noopener">
+      <div class="repo-name">prompt-evaluation-framework</div>
+      <div class="repo-desc">Score prompts on correctness, completeness, relevance, format, consistency. A/B testing pipeline.</div>
+      <div class="repo-tags"><span class="tag">evaluation</span><span class="tag">metrics</span><span class="tag">testing</span></div>
+      <div class="repo-meta"><span>📊 5 dimensions</span></div>
+    </a>
+
+    <a class="repo-card" href="https://github.com/AI-Prompt-Development/zero-shot-few-shot-examples" target="_blank" rel="noopener">
+      <div class="repo-name">zero-shot-few-shot-examples</div>
+      <div class="repo-desc">Practical examples across 20+ task types. When to use zero-shot vs few-shot and common pitfalls.</div>
+      <div class="repo-tags"><span class="tag">zero-shot</span><span class="tag">few-shot</span><span class="tag">examples</span></div>
+      <div class="repo-meta"><span>📖 20+ task types</span></div>
+    </a>
+
+  </div>
+</div>
+
+<div class="langs" id="languages">
+  <div class="section-title">Available in 15 Languages</div>
+  <div class="section-sub" style="margin-bottom:24px">All repositories include prompts adapted for each language and culture</div>
+  <div class="lang-grid">
+    <div class="lang-card"><span class="lang-flag">🇬🇧</span> English</div>
+    <div class="lang-card"><span class="lang-flag">🇹🇷</span> Türkçe</div>
+    <div class="lang-card"><span class="lang-flag">🇩🇪</span> Deutsch</div>
+    <div class="lang-card"><span class="lang-flag">🇫🇷</span> Français</div>
+    <div class="lang-card"><span class="lang-flag">🇪🇸</span> Español</div>
+    <div class="lang-card"><span class="lang-flag">🇸🇦</span> العربية</div>
+    <div class="lang-card"><span class="lang-flag">🇨🇳</span> 中文</div>
+    <div class="lang-card"><span class="lang-flag">🇷🇺</span> Русский</div>
+    <div class="lang-card"><span class="lang-flag">🇯🇵</span> 日本語</div>
+    <div class="lang-card"><span class="lang-flag">🇰🇷</span> 한국어</div>
+    <div class="lang-card"><span class="lang-flag">🇧🇷</span> Português</div>
+    <div class="lang-card"><span class="lang-flag">🇮🇹</span> Italiano</div>
+    <div class="lang-card"><span class="lang-flag">🇮🇳</span> हिन्दी</div>
+    <div class="lang-card"><span class="lang-flag">🇳🇱</span> Nederlands</div>
+    <div class="lang-card"><span class="lang-flag">🇵🇱</span> Polski</div>
+  </div>
+</div>
+
+<footer>
+  <p>AI Prompt Development — Open-source prompt engineering resources</p>
+  <div class="footer-links">
+    <a href="https://github.com/AI-Prompt-Development" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://x.com/PromptDevAI" target="_blank" rel="noopener">Twitter / X</a>
+    <a href="https://www.linkedin.com/in/ai-prompt-development/" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://github.com/AI-Prompt-Development/prompt-engineering-guide" target="_blank" rel="noopener">Get Started</a>
+  </div>
+  <p style="margin-top:16px;font-size:.78rem">MIT License · Free forever · No paywalls · No tracking</p>
+</footer>
+
+</body>
+</html>
