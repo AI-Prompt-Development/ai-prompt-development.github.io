@@ -168,7 +168,9 @@ nav{position:sticky;top:0;z-index:100;background:rgba(13,17,23,.95);
 .langs{max-width:1100px;margin:0 auto;padding:0 24px 60px}
 .lang-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}
 .lang-card{background:var(--panel);border:1px solid var(--border);border-radius:8px;
-  padding:12px 16px;display:flex;align-items:center;gap:10px;font-size:.85rem}
+  padding:12px 16px;display:flex;align-items:center;gap:10px;font-size:.85rem;
+  text-decoration:none;color:var(--text);cursor:pointer;transition:border-color .15s,transform .15s}
+.lang-card:hover{border-color:var(--accent);transform:translateY(-1px);color:var(--accent)}
 .lang-flag{font-size:1.3rem}
 
 /* FOOTER */
@@ -316,21 +318,21 @@ footer .footer-links{display:flex;gap:20px;justify-content:center;margin-top:12p
   <div class="section-title">Available in 15 Languages</div>
   <div class="section-sub" style="margin-bottom:24px">All repositories include prompts adapted for each language and culture</div>
   <div class="lang-grid">
-    <div class="lang-card"><span class="lang-flag">🇬🇧</span> English</div>
-    <div class="lang-card"><span class="lang-flag">🇹🇷</span> Türkçe</div>
-    <div class="lang-card"><span class="lang-flag">🇩🇪</span> Deutsch</div>
-    <div class="lang-card"><span class="lang-flag">🇫🇷</span> Français</div>
-    <div class="lang-card"><span class="lang-flag">🇪🇸</span> Español</div>
-    <div class="lang-card"><span class="lang-flag">🇸🇦</span> العربية</div>
-    <div class="lang-card"><span class="lang-flag">🇨🇳</span> 中文</div>
-    <div class="lang-card"><span class="lang-flag">🇷🇺</span> Русский</div>
-    <div class="lang-card"><span class="lang-flag">🇯🇵</span> 日本語</div>
-    <div class="lang-card"><span class="lang-flag">🇰🇷</span> 한국어</div>
-    <div class="lang-card"><span class="lang-flag">🇧🇷</span> Português</div>
-    <div class="lang-card"><span class="lang-flag">🇮🇹</span> Italiano</div>
-    <div class="lang-card"><span class="lang-flag">🇮🇳</span> हिन्दी</div>
-    <div class="lang-card"><span class="lang-flag">🇳🇱</span> Nederlands</div>
-    <div class="lang-card"><span class="lang-flag">🇵🇱</span> Polski</div>
+    <a class="lang-card" href="https://github.com/AI-Prompt-Development/multilingual-prompt-library" target="_blank" rel="noopener"><span class="lang-flag">🇬🇧</span> English</a>
+    <a class="lang-card" href="https://github.com/AI-Prompt-Development/multilingual-prompt-library" target="_blank" rel="noopener"><span class="lang-flag">🇹🇷</span> Türkçe</a>
+    <a class="lang-card" href="https://github.com/AI-Prompt-Development/multilingual-prompt-library" target="_blank" rel="noopener"><span class="lang-flag">🇩🇪</span> Deutsch</a>
+    <a class="lang-card" href="https://github.com/AI-Prompt-Development/multilingual-prompt-library" target="_blank" rel="noopener"><span class="lang-flag">🇫🇷</span> Français</a>
+    <a class="lang-card" href="https://github.com/AI-Prompt-Development/multilingual-prompt-library" target="_blank" rel="noopener"><span class="lang-flag">🇪🇸</span> Español</a>
+    <a class="lang-card" href="https://github.com/AI-Prompt-Development/multilingual-prompt-library" target="_blank" rel="noopener"><span class="lang-flag">🇸🇦</span> العربية</a>
+    <a class="lang-card" href="https://github.com/AI-Prompt-Development/multilingual-prompt-library" target="_blank" rel="noopener"><span class="lang-flag">🇨🇳</span> 中文</a>
+    <a class="lang-card" href="https://github.com/AI-Prompt-Development/multilingual-prompt-library" target="_blank" rel="noopener"><span class="lang-flag">🇷🇺</span> Русский</a>
+    <a class="lang-card" href="https://github.com/AI-Prompt-Development/multilingual-prompt-library" target="_blank" rel="noopener"><span class="lang-flag">🇯🇵</span> 日本語</a>
+    <a class="lang-card" href="https://github.com/AI-Prompt-Development/multilingual-prompt-library" target="_blank" rel="noopener"><span class="lang-flag">🇰🇷</span> 한국어</a>
+    <a class="lang-card" href="https://github.com/AI-Prompt-Development/multilingual-prompt-library" target="_blank" rel="noopener"><span class="lang-flag">🇧🇷</span> Português</a>
+    <a class="lang-card" href="https://github.com/AI-Prompt-Development/multilingual-prompt-library" target="_blank" rel="noopener"><span class="lang-flag">🇮🇹</span> Italiano</a>
+    <a class="lang-card" href="https://github.com/AI-Prompt-Development/multilingual-prompt-library" target="_blank" rel="noopener"><span class="lang-flag">🇮🇳</span> हिन्दी</a>
+    <a class="lang-card" href="https://github.com/AI-Prompt-Development/multilingual-prompt-library" target="_blank" rel="noopener"><span class="lang-flag">🇳🇱</span> Nederlands</a>
+    <a class="lang-card" href="https://github.com/AI-Prompt-Development/multilingual-prompt-library" target="_blank" rel="noopener"><span class="lang-flag">🇵🇱</span> Polski</a>
   </div>
 </div>
 
@@ -339,7 +341,6 @@ footer .footer-links{display:flex;gap:20px;justify-content:center;margin-top:12p
   <div class="footer-links">
     <a href="https://github.com/AI-Prompt-Development" target="_blank" rel="noopener">GitHub</a>
     <a href="https://x.com/PromptDevAI" target="_blank" rel="noopener">Twitter / X</a>
-    <a href="https://www.linkedin.com/in/ai-prompt-development/" target="_blank" rel="noopener">LinkedIn</a>
     <a href="https://github.com/AI-Prompt-Development/prompt-engineering-guide" target="_blank" rel="noopener">Get Started</a>
   </div>
   <p style="margin-top:16px;font-size:.78rem">MIT License · Free forever · No paywalls · No tracking</p>
